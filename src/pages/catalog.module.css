@@ -1,0 +1,73 @@
+.title {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.topBar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filters {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.filterBtn, .activeBtn {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.activeBtn {
+  background: #8b5e3c;
+  color: white;
+  border-color: #8b5e3c;
+}
+
+.search {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+.searchRow {
+  display: flex;
+  gap: 5px;
+}
+.searchBtn {
+  padding: 5px 12px;
+  border: 1px solid #966541;
+  background: #966541;
+  color: white;
+  cursor: pointer;
+  border-radius: 10px;
+  font-family: inherit;
+}
+.searchBtn:hover {
+  background: #5b3b22;
+  border-color: #5b3b22;
+}

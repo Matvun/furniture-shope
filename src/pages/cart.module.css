@@ -1,0 +1,139 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.title {
+  font-size: 24px;
+  color: #5a3e2a;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.empty {
+  text-align: center;
+  color: #888;
+  margin: 40px 0;
+  font-size: 16px;
+}
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+}
+.image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.info {
+  flex: 1;
+}
+.name {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+.price {
+  font-size: 13px;
+  color: #777;
+}
+.sum {
+  font-weight: bold;
+  color: #966541;
+  min-width: 90px;
+  text-align: right;
+}
+.removeBtn {
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 13px;
+}
+.removeBtn:hover {
+  background: #f3e5d8;
+  border-color: #966541;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.total {
+  font-size: 18px;
+  font-weight: bold;
+  color: #966541;
+}
+.clearBtn {
+  background: #966541;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+.clearBtn:hover {
+  background: #5b3b22;
+}
+@media (max-width: 600px) {
+  .item {
+    flex-wrap: wrap;
+  }
+  .sum {
+    min-width: auto;
+  }
+}
+.form {
+  margin-top: 30px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.formTitle {
+  font-size: 18px;
+  color: #5a3e2a;
+  margin-bottom: 5px;
+  text-align: center;
+}
+.input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+}
+.input:focus {
+  outline: none;
+  border-color: #966541;
+}
+.submitBtn {
+  background: #966541;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+.submitBtn:hover {
+  background: #5b3b22;
+}

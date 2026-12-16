@@ -1,0 +1,140 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: rgba(255, 255, 255, 0.92);
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e5d8c8;
+  color: #333;
+}
+
+.title {
+  font-size: 28px;
+  color: #5a3e2a;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #6b5848;
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+
+.infoGrid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.card {
+  flex: 1;
+  min-width: 260px;
+  background-color: #fbf8f4;
+  border: 1px solid #e5d8c8;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.sectionTitle {
+  font-size: 18px;
+  color: #5a3e2a;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #e5d8c8;
+}
+
+.row {
+  margin-top: 8px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.shopItem {
+  margin-top: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed #dfd2c3;
+}
+
+.shopItem:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.shopCity {
+  font-weight: bold;
+  color: #966541;
+  font-size: 15px;
+}
+
+.shopDetail {
+  font-size: 14px;
+  color: #555;
+  margin-top: 3px;
+}
+
+.form {
+  background-color: #fbf8f4;
+  border: 1px solid #e5d8c8;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.formRow {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.input,
+.textarea {
+  flex: 1;
+  min-width: 220px;
+  padding: 10px 12px;
+  border: 1px solid #d4c4b2;
+  border-radius: 8px;
+  background-color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  color: #333;
+}
+
+.input:focus,
+.textarea:focus {
+  outline: none;
+  border-color: #966541;
+}
+
+.textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.submitBtn {
+  align-self: flex-start;
+  background-color: #966541;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.submitBtn:hover {
+  background-color: #5b3b22;
+}
+
+.success {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background-color: #eef7ed;
+  border: 1px solid #b7dfb9;
+  color: #256029;
+  font-size: 14px;
+}
